@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c3c0ad9c72951c419d188d321dd117a, type: 3}
+  m_Name: a1
+  m_EditorClassIdentifier: 
+  attackName: "\u5358\u4F531"
+  damage: 30
+  castTime: 0.5
+  cooldown: 0.5
+  isAoE: 0
+  aoeType: 0
+  aoePrefab: {fileID: 0}
+  aoeSize: {x: 3, y: 1, z: 3}
+  aoeDelay: 0.5
+  aoeDuration: 2

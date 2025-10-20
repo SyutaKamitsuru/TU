@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a0ae7b13fe4e184ab5c61c03d8c0ee1, type: 3}
+  m_Name: GDoragonAT
+  m_EditorClassIdentifier: 
+  timeline:
+  - time: 3
+    attackGroup:
+      groupName: "\u4E09\u6975\u9663"
+      groupEntries:
+      - attack: {fileID: 11400000, guid: 9567587325519514db8814ca446387e8, type: 2}
+        delay: 0
+        aoeSpawnPointName: p1
+      - attack: {fileID: 11400000, guid: cfe5fe1314e4e6847a00be64000ebaa1, type: 2}
+        delay: 0
+        aoeSpawnPointName: p2
+      - attack: {fileID: 11400000, guid: 6ebe88ee3a6ab06428a443a5024789dd, type: 2}
+        delay: 0
+        aoeSpawnPointName: p3
+  - time: 3
+    attackGroup:
+      groupName: "\u9006\u6642\u88C2\u9663"
+      groupEntries:
+      - attack: {fileID: 11400000, guid: 14c85ca3455f49f4aa81cefc126838da, type: 2}
+        delay: 0
+        aoeSpawnPointName: p0
+      - attack: {fileID: 11400000, guid: 1d3395688aec1d64a9a1668caa95058d, type: 2}
+        delay: 0
+        aoeSpawnPointName: p0
+  - time: 8
+    attackGroup:
+      groupName: FireBless
+      groupEntries:
+      - attack: {fileID: 11400000, guid: ab7238ccb3e986e4c9e4f72374e44259, type: 2}
+        delay: 0
+        aoeSpawnPointName: p0

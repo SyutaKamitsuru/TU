@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc2adb4d4b8d0a34eab16cfec66754d1, type: 3}
+  m_Name: Recovery
+  m_EditorClassIdentifier: 
+  skillName: "\u56DE\u606F"
+  cooldown: 120
+  icon: {fileID: 0}
+  nextSkills: []
+  effects:
+  - {fileID: 11400000, guid: 7586c400a94621042a3452793717ef38, type: 2}
+  needTarget: 0
